@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Draw.io backup / temp files
+*.bkp
+~$*
+
+# Logs and temp files
+*.log
+*.tmp
