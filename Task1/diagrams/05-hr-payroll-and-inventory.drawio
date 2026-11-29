@@ -1,0 +1,199 @@
+<mxfile host="65bd71144e">
+    <diagram name="As-Is" id="p5_asis">
+        <mxGraphModel dx="1298" dy="1144" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="860" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c2" value="&lt;b&gt;&lt;font style='font-size:17px;color:#ffffff'&gt;DFD 5 (As-Is): Кадровый учёт, начисление зарплаты и учёт ТМЦ&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:12px;color:#cbd5e1'&gt;Текущее состояние: ПДн сотрудников и складские данные в файловых базах 1С на общем сервере + незащищённый обмен по OLE&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#475569;strokeWidth=1.5;fontColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=16;" parent="1" vertex="1">
+                    <mxGeometry x="30" y="12" width="1440" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" value="&lt;font style='color:#0f172a'&gt;&lt;b&gt; Офисный физический сервер Windows Server 2022 &lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#ef4444;strokeWidth=2;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="310" y="90" width="880" height="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Сотрудники (35 чел., рост ×5)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="150" width="175" height="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Бухгалтер&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="310" width="175" height="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Сотрудник склада&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="480" width="175" height="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;ФНС / СФР / Поставщики&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+                    <mxGeometry x="1270" y="310" width="175" height="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;5.1 Кадровый учёт и расчёт зарплаты&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="175" width="240" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;5.2 Внутриплатформенный обмен 1С ↔ 1С&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="310" width="240" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;5.3 Учёт ТМЦ и закупок оборудования&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="395" width="240" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D1 | 1С:Бухгалтерия (файловый режим)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;ПДн сотрудников, СНИЛС, ИНН, оклады (.1CD)&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#ffedd5;strokeColor=#ea580c;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="145" width="310" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D2 | 1С:Торговля и склад (файловый режим)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Остатки ТМЦ, закупки, накладные (.1CD)&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#ffedd5;strokeColor=#ea580c;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="475" width="310" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" value="&lt;font style='color:#0f172a'&gt;Паспорт, СНИЛС, ИНН,&lt;br&gt;больничные, реквизиты&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#64748b;endArrow=classic;endFill=1;startArrow=none;" parent="1" source="c4" target="c8" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" value="&lt;font style='color:#0f172a'&gt;Расчёт ЗП и кадровые операции&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#64748b;endArrow=classic;endFill=1;startArrow=none;" parent="1" source="c5" target="c8" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="125" y="270"/>
+                            <mxPoint x="490" y="270"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c15" value="&lt;font style='color:#991b1b'&gt;Запись ПДн и ЗП в .1CD&lt;br&gt;(без TDE и аудита)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" parent="1" source="c8" target="c11" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" value="&lt;font style='color:#991b1b'&gt;Синхронизация данных&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" parent="1" source="c11" target="c9" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" value="&lt;font style='color:#991b1b'&gt;Незащищённый обмен [OLE]&lt;br&gt;без аутентификации и логов&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" parent="1" source="c9" target="c12" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" value="&lt;font style='color:#0f172a'&gt;Приход/расход ТМЦ и оборудования&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#64748b;endArrow=classic;endFill=1;startArrow=none;" parent="1" source="c6" target="c10" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" value="&lt;font style='color:#991b1b'&gt;Запись в .1CD (общий сервер)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" parent="1" source="c10" target="c12" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" value="&lt;font style='color:#0f172a'&gt;Отчётность по кадрам и налогам&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#64748b;endArrow=classic;endFill=1;startArrow=none;" parent="1" source="c8" target="c7" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="490" y="115"/>
+                            <mxPoint x="1355" y="115"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c21" value="&lt;font style='color:#0f172a'&gt;Накладные и закупки&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#64748b;endArrow=classic;endFill=1;startArrow=none;" parent="1" source="c10" target="c7" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="490" y="585"/>
+                            <mxPoint x="1355" y="585"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c22" value="&lt;b&gt;&lt;font style='color:#991b1b;font-size:12px'&gt;Ключевые проблемы As-Is&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='color:#1e293b;font-size:11px'&gt;• P-07: Обе 1С работают в файловом режиме (.1CD) на одном сервере — нет шифрования и отказоустойчивости&lt;br&gt;• P-01 / P-03: Нет строгого разделения доступа и аудита просмотров зарплат и ПДн сотрудников&lt;br&gt;• P-07: Внутриплатформенный обмен через OLE не шифруется и плохо масштабируется на филиалы&lt;br&gt;• P-11: Смешение HR/Payroll, склада, AD и медкарт на одном физическом сервере (SPOF)&lt;/font&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.8;fontColor=#1e293b;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="645" width="640" height="165" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" value="&lt;b&gt;&lt;font style='color:#0f172a;font-size:12px'&gt;Легенда (нотация DFD Gane &amp;amp; Sarson)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='color:#1e293b;font-size:11px'&gt;• Прямоугольник — Внешняя сущность (External Entity)&lt;br&gt;• Скруглённый блок — Процесс (Process)&lt;br&gt;• Открытый справа блок — Хранилище (Data Store)&lt;br&gt;• Стрелка — Поток данных (Data Flow)&lt;br&gt;• Красная пунктирная стрелка — Неучтённый / рисковый поток&lt;/font&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#f1f5f9;strokeColor=#64748b;strokeWidth=1.8;fontColor=#1e293b;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="655" width="380" height="130" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Protected (To-Be)" id="p5_tobe">
+        <mxGraphModel dx="1422" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1560" pageHeight="920" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c2" value="&lt;b&gt;&lt;font style='font-size:17px;color:#ffffff'&gt;DFD 5 (Protected): Кадровый учёт, начисление зарплаты и учёт ТМЦ&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:12px;color:#cbd5e1'&gt;Целевой поток: клиент-серверные 1С на PostgreSQL (TDE), изолированный сегмент HR/ERP, защищённый API-обмен (TLS 1.3), RBAC и аудит&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#475569;strokeWidth=1.5;fontColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=16;" parent="1" vertex="1">
+                    <mxGeometry x="30" y="12" width="1440" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" value="&lt;font style='color:#0f172a'&gt;&lt;b&gt; Изолированный ERP/HR VLAN (Клиент-серверная 1С + PostgreSQL + Vault) &lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#22c55e;strokeWidth=2;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="290" y="90" width="930" height="595" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Сотрудники&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+                    <mxGeometry x="30" y="150" width="175" height="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Бухгалтер / HR&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+                    <mxGeometry x="30" y="315" width="175" height="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Сотрудник склада&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+                    <mxGeometry x="30" y="495" width="175" height="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;ФНС / СФР / Поставщики&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+                    <mxGeometry x="1310" y="315" width="175" height="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;5.1 Сервер 1С:Бухгалтерия (HR/Payroll)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#14532d'&gt;TLS 1.3, SSO/MFA (Keycloak), RBAC:hr_bookkeeper&lt;/font&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="165" width="250" height="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;5.2 Интеграционный шлюз (REST/Kafka)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#14532d'&gt;Замена OLE → mTLS + фильтрация полей&lt;/font&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="330" width="250" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;5.3 Сервер 1С:Торговля и склад&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#14532d'&gt;TLS 1.3, SSO, RBAC:warehouse (без HR)&lt;/font&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="480" width="250" height="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D1 | HR/Accounting DB (PostgreSQL)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;TDE (AES-256) + Vault | TAG:HR_EMPLOYEE&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="155" width="340" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D2 | Inventory DB (PostgreSQL)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;TDE + шифр. бэкапы | TAG:INTERNAL&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="375" width="340" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D3 | Elastic SIEM + DLP&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Аудит доступа к HR/ЗП + запрет выгрузки ПДн&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="560" width="340" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" value="&lt;font style='color:#0f172a'&gt;Кадровые документы [TLS 1.3]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c4" target="c8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" value="&lt;font style='color:#0f172a'&gt;Работа с кадрами/ЗП&lt;br&gt;[MFA + RBAC:hr_bookkeeper]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c5" target="c8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" value="&lt;font style='color:#14532d'&gt;Шифрованные ПДн и оклады&lt;br&gt;[TLS + TDE + TAG:HR_EMPLOYEE]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" parent="1" edge="1" source="c8" target="c11">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" value="&lt;font style='color:#14532d'&gt;Сводные проводки (без ПДн)&lt;br&gt;[mTLS]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" parent="1" edge="1" source="c8" target="c9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" value="&lt;font style='color:#14532d'&gt;Данные по закупкам ТМЦ&lt;br&gt;[mTLS + RBAC]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" parent="1" edge="1" source="c9" target="c10">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" value="&lt;font style='color:#0f172a'&gt;Учёт ТМЦ [TLS 1.3 + RBAC:warehouse]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c6" target="c10">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" value="&lt;font style='color:#14532d'&gt;Учёт ТМЦ и оборудования&lt;br&gt;[TLS + TDE]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=classic;startFill=1;" parent="1" edge="1" source="c10" target="c12">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="710" y="527"/>
+                            <mxPoint x="710" y="417"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c21" value="&lt;font style='color:#0f172a'&gt;Отчётность в ФНС/СФР [КЭП + TLS]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c8" target="c7">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="465" y="115"/>
+                            <mxPoint x="1395" y="115"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c22" value="&lt;font style='color:#0f172a'&gt;ЭДО с поставщиками [TLS]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c10" target="c7">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1255" y="527"/>
+                            <mxPoint x="1255" y="355"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c23" value="&lt;font style='color:#0f172a'&gt;Аудит обращений к HR/ЗП&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94a3b8;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#94a3b8;endArrow=classic;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c8" target="c13">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="670" y="240"/>
+                            <mxPoint x="670" y="602"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c24" value="&lt;font style='color:#0f172a'&gt;Аудит операций склада&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94a3b8;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#94a3b8;endArrow=classic;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c10" target="c13">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="635" y="560"/>
+                            <mxPoint x="635" y="620"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c25" value="&lt;b&gt;&lt;font style='color:#14532d;font-size:12px'&gt;Применённые меры защиты&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='color:#1e293b;font-size:11px'&gt;• Разделение БД 1С: HR/ЗП (TAG:HR_EMPLOYEE) физически отделены от ТМЦ и медкарт&lt;br&gt;• Отказ от файлового режима и OLE → клиент-серверная 1С (PostgreSQL + TDE) + обмен по mTLS/API&lt;br&gt;• Строгий RBAC + MFA для бухгалтерии/HR; DLP блокирует несанкционированный экспорт зарплатных ведомостей&lt;br&gt;• Готовность к масштабированию на новые филиалы через централизованный кластер БД&lt;/font&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=1.8;fontColor=#1e293b;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;" parent="1" vertex="1">
+                    <mxGeometry x="30" y="725" width="690" height="165" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" value="&lt;b&gt;&lt;font style='color:#0f172a;font-size:12px'&gt;Легенда (нотация DFD Gane &amp;amp; Sarson)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='color:#1e293b;font-size:11px'&gt;• Прямоугольник — Внешняя сущность (External Entity)&lt;br&gt;• Скруглённый блок — Процесс (Process)&lt;br&gt;• Открытый справа блок — Хранилище (Data Store)&lt;br&gt;• Стрелка — Поток данных (Data Flow)&lt;br&gt;• Зелёный контур — Защищённый компонент / мера ИБ&lt;br&gt;• Пунктирная рамка — Граница доверия (Trust Boundary)&lt;/font&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#f1f5f9;strokeColor=#64748b;strokeWidth=1.8;fontColor=#1e293b;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="730" width="380" height="145" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

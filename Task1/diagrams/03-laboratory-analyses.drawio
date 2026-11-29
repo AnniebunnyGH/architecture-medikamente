@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="As-Is" id="p3_asis">
+    <mxGraphModel dx="1422" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="c2" value="&lt;b&gt;&lt;font style='font-size:17px;color:#ffffff'&gt;DFD 3 (As-Is): Направление и получение результатов лабораторных анализов&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:12px;color:#cbd5e1'&gt;Текущее состояние: на C4-схеме лаборатория не подключена — обмен ПДн и анализами идёт по неучтённым ручным каналам (почта/бумага/Excel)&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#475569;strokeWidth=1.5;fontColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=16;" parent="1" vertex="1">
+          <mxGeometry x="30" y="12" width="1440" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3" value="&lt;font style='color:#0f172a'&gt;&lt;b&gt; Офисная сеть и Windows Server 2022 &lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#ef4444;strokeWidth=2;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="90" width="820" height="520" as="geometry"/>
+        </mxCell>
+        <mxCell id="c4" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Врач / Ресепшен&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="40" y="180" width="175" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="c5" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Пациент&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="40" y="440" width="175" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="c6" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Внешняя медицинская
+лаборатория&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="1220" y="290" width="175" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="c7" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;3.1 Формирование реестра и направления&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="370" y="175" width="230" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="c8" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;3.2 Ручная отправка и получение (Outlook/бумага)&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="740" y="175" width="250" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="c9" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;3.3 Ручная раскладка PDF-результатов&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="740" y="430" width="250" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="c10" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D1 | Laboratory Registry/
+RegistryByDate.xlsx&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Открытый реестр анализов с ФИО&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#ffedd5;strokeColor=#ea580c;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="360" y="325" width="250" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="c11" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D2 | Exchange Mail Server&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Неучтённая пересылка ПДн и PDF&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#ffedd5;strokeColor=#ea580c;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="740" y="305" width="250" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="c12" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D3 | Pacients/Pacient1-FIO-BD/*&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Сканы/PDF анализов на общем диске&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#ffedd5;strokeColor=#ea580c;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="360" y="470" width="250" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="c13" value="&lt;font style='color:#0f172a'&gt;ФИО, ДР, перечень анализов&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#64748b;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c4" target="c7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c14" value="&lt;font style='color:#991b1b'&gt;Запись в дневной реестр&lt;br&gt;(открытый Excel)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c7" target="c10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c15" value="&lt;font style='color:#991b1b'&gt;Направление с полными ПДн&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c7" target="c8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c16" value="&lt;font style='color:#991b1b'&gt;Отправка/приём писем&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=classic;startFill=1;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c8" target="c11">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c17" value="&lt;font style='color:#991b1b'&gt;ТЕНЕВОЙ ПОТОК: ФИО, ДР + анализы&lt;br&gt;(почта/бумага, без API и шифрования)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=classic;startFill=1;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c8" target="c6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="217"/>
+              <mxPoint x="1060" y="325"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c18" value="&lt;font style='color:#991b1b'&gt;PDF-результаты с ФИО&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c11" target="c9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c19" value="&lt;font style='color:#991b1b'&gt;Сохранение PDF в папку пациента&lt;br&gt;(риск ошибки адресата)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c9" target="c12">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c20" value="&lt;font style='color:#991b1b'&gt;Выдача на руки / отправка по e-mail&lt;br&gt;(без шифрования и контроля)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontSize=11;fontColor=#991b1b;labelBackgroundColor=#ffffff;labelBorderColor=#ef4444;endArrow=classic;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c9" target="c5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="865" y="580"/>
+              <mxPoint x="125" y="580"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c21" value="&lt;b&gt;&lt;font style='color:#991b1b;font-size:12px'&gt;Ключевые проблемы As-Is&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='color:#1e293b;font-size:11px'&gt;• P-04: Лаборатория не интегрирована — данные утекают через почту и ручные выгрузки&lt;br&gt;• P-02 / P-13: Передача избыточных ПДн (ФИО, ДР, контакты) во внешнюю организацию&lt;br&gt;• P-03: Нет аудита, кто скачал или кому отправили PDF с результатами анализов&lt;br&gt;• P-14: Высокий риск человеческой ошибки (чужие анализы в чужую папку/письмо)&lt;/font&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.8;fontColor=#1e293b;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="40" y="645" width="620" height="165" as="geometry"/>
+        </mxCell>
+        <mxCell id="c22" value="&lt;b&gt;&lt;font style='color:#0f172a;font-size:12px'&gt;Легенда (нотация DFD Gane &amp;amp; Sarson)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='color:#1e293b;font-size:11px'&gt;• Прямоугольник — Внешняя сущность (External Entity)&lt;br&gt;• Скруглённый блок — Процесс (Process)&lt;br&gt;• Открытый справа блок — Хранилище (Data Store)&lt;br&gt;• Стрелка — Поток данных (Data Flow)&lt;br&gt;• Красная пунктирная стрелка — Неучтённый / рисковый поток&lt;/font&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#f1f5f9;strokeColor=#64748b;strokeWidth=1.8;fontColor=#1e293b;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1060" y="655" width="380" height="130" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Protected (To-Be)" id="p3_tobe">
+    <mxGraphModel dx="1422" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1560" pageHeight="920" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="c2" value="&lt;b&gt;&lt;font style='font-size:17px;color:#ffffff'&gt;DFD 3 (Protected): API-интеграция с лабораторией (Privacy by Default)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:12px;color:#cbd5e1'&gt;Целевой поток: псевдонимизация на границе (lab_order_uuid без ФИО), mTLS, валидация API-контрактов (OPA), защищённая выдача в МП&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#475569;strokeWidth=1.5;fontColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=16;" parent="1" vertex="1">
+          <mxGeometry x="30" y="12" width="1440" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3" value="&lt;font style='color:#0f172a'&gt;&lt;b&gt; Внутренний защищённый контур K8s (mTLS + Vault + OpenMetadata) &lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#22c55e;strokeWidth=2;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="290" y="90" width="680" height="600" as="geometry"/>
+        </mxCell>
+        <mxCell id="c4" value="&lt;font style='color:#0f172a'&gt;&lt;b&gt; Partner API Gateway (DMZ) &lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#3b82f6;strokeWidth=2;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1010" y="90" width="250" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="c5" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Врач&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="30" y="170" width="175" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="c6" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Пациент
+(ЛК / МП)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="30" y="480" width="175" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="c7" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Внешняя
+лаборатория
+(Partner API)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;[Внешняя сущность]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=4;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="290" width="175" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="c8" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;3.1 Lab Order &amp;amp; Pseudonymizer&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#14532d'&gt;Замена patient_uuid → lab_order_uuid&lt;/font&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="330" y="160" width="230" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="c9" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;3.2 Lab Result Ingestion &amp;amp; Validation&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#14532d'&gt;Schema check, AV, Presidio, детокенизация&lt;/font&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="330" y="325" width="230" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="c10" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;3.3 Patient Portal / Mobile API&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#14532d'&gt;BOLA check: JWT.sub == patient_uuid&lt;/font&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="330" y="480" width="230" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="c11" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;3.4 Partner API Gateway&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#14532d'&gt;mTLS (TLS 1.3), OAuth2, OPA Contract Filter&lt;/font&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="1030" y="280" width="210" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="c12" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D1 | Lab Mapping DB (PostgreSQL)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;lab_order_uuid ↔ patient_uuid | AES-256&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="650" y="155" width="290" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="c13" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D2 | EHR &amp;amp; Lab Results (PG + S3)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;SSE-KMS / AES-256 | TAG:PHI_MEDICAL&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="650" y="330" width="290" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="c14" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;D3 | Elastic SIEM + CI/CD OPA Gate&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Аудит API + автопроверка контрактов&lt;/font&gt;" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#d1fae5;strokeColor=#059669;strokeWidth=2;fontSize=12;fontColor=#0f172a;align=center;verticalAlign=middle;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="650" y="560" width="290" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="c15" value="&lt;font style='color:#0f172a'&gt;Назначение анализов&lt;br&gt;[TLS 1.3 + RBAC:doctor]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c5" target="c8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c16" value="&lt;font style='color:#14532d'&gt;Сохранение связки UUID&lt;br&gt;[AES-256 + Vault KMS]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c8" target="c12">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c17" value="&lt;font style='color:#14532d'&gt;Псевдоним lab_order_uuid +&lt;br&gt;коды тестов [БЕЗ ПДн/ФИО]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c8" target="c11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="985" y="207"/>
+              <mxPoint x="985" y="310"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c18" value="&lt;font style='color:#0f172a'&gt;Заявка по API (только штрих-код)&lt;br&gt;[mTLS + JWS]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c11" target="c7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c19" value="&lt;font style='color:#0f172a'&gt;Результаты по lab_order_uuid&lt;br&gt;[mTLS + Webhook/API]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c7" target="c11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1405" y="430"/>
+              <mxPoint x="1135" y="430"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c20" value="&lt;font style='color:#14532d'&gt;Валидированный payload&lt;br&gt;[OPA: NO_EXTRA_PII]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c11" target="c9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="370"/>
+              <mxPoint x="595" y="370"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c21" value="&lt;font style='color:#14532d'&gt;Поиск patient_uuid&lt;br&gt;по lab_order_uuid&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c9" target="c12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="595" y="340"/>
+              <mxPoint x="595" y="195"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" value="&lt;font style='color:#14532d'&gt;Зашифрованные результаты&lt;br&gt;[AES-256 + TAG:PHI_MEDICAL]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c9" target="c13">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c23" value="&lt;font style='color:#14532d'&gt;Анализы строго для patient_uuid&lt;br&gt;[ABAC]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#22c55e;strokeWidth=2;fontSize=11;fontColor=#14532d;labelBackgroundColor=#ffffff;labelBorderColor=#22c55e;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c13" target="c10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="795" y="455"/>
+              <mxPoint x="445" y="455"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c24" value="&lt;font style='color:#0f172a'&gt;Только СВОИ анализы&lt;br&gt;[TLS 1.3 + JWT + Anti-BOLA]&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#3b82f6;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#3b82f6;endArrow=classic;endFill=1;startArrow=none;" parent="1" edge="1" source="c10" target="c6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c25" value="&lt;font style='color:#0f172a'&gt;Аудит партнёрского API&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94a3b8;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#94a3b8;endArrow=classic;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c11" target="c14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1135" y="602"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c26" value="&lt;font style='color:#0f172a'&gt;Аудит просмотров пациентом&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94a3b8;strokeWidth=2;fontSize=11;fontColor=#0f172a;labelBackgroundColor=#ffffff;labelBorderColor=#94a3b8;endArrow=classic;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;" parent="1" edge="1" source="c10" target="c14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="445" y="602"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c27" value="&lt;b&gt;&lt;font style='color:#14532d;font-size:12px'&gt;Применённые меры защиты (Privacy by Default для партнёров)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='color:#1e293b;font-size:11px'&gt;• Псевдонимизация: лаборатория получает только lab_order_uuid и перечень тестов — ФИО и контакты скрыты&lt;br&gt;• API-контракт закрывает конфиденциальные поля + OPA проверяет контракты в CI/CD перед релизом&lt;br&gt;• mTLS (взаимная аутентификация сертификатами) + JWS-подпись + строгий Rate Limiting&lt;br&gt;• Защита от BOLA/IDOR: пациент в МП физически не может запросить чужой результат (проверка владельца)&lt;/font&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=1.8;fontColor=#1e293b;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="30" y="725" width="720" height="165" as="geometry"/>
+        </mxCell>
+        <mxCell id="c28" value="&lt;b&gt;&lt;font style='color:#0f172a;font-size:12px'&gt;Легенда (нотация DFD Gane &amp;amp; Sarson)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='color:#1e293b;font-size:11px'&gt;• Прямоугольник — Внешняя сущность (External Entity)&lt;br&gt;• Скруглённый блок — Процесс (Process)&lt;br&gt;• Открытый справа блок — Хранилище (Data Store)&lt;br&gt;• Стрелка — Поток данных (Data Flow)&lt;br&gt;• Зелёный контур — Защищённый компонент / мера ИБ&lt;br&gt;• Пунктирная рамка — Граница доверия (Trust Boundary)&lt;/font&gt;" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=14;fillColor=#f1f5f9;strokeColor=#64748b;strokeWidth=1.8;fontColor=#1e293b;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;spacingRight=8;" parent="1" vertex="1">
+          <mxGeometry x="1140" y="730" width="380" height="145" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
