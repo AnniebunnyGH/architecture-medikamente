@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Ishikawa (Migration Bottlenecks)" id="ishikawa_1">
+    <mxGraphModel dx="1800" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1160" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="i2" value="&lt;b&gt;&lt;font style='font-size:18px;color:#ffffff'&gt;Диаграмма Исикавы («Рыбья кость»): Потенциальные узкие места миграции системы «Медикаменте»&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:12px;color:#cbd5e1'&gt;Анализ причин деградации производительности и сбоев при переходе с монолита/Excel/файловой 1С на микросервисную архитектуру (K8s) и 5-кратном росте&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#475569;strokeWidth=1.5;fontColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=18;spacingRight=18;" parent="1" vertex="1">
+          <mxGeometry x="40" y="16" width="2120" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="i3" value="" style="endSize=10;html=1;rounded=0;strokeColor=#94a3b8;strokeWidth=5;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="585" as="sourcePoint"/>
+            <mxPoint x="1745" y="585" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i4" value="&lt;b&gt;&lt;font style='font-size:14px;color:#fecaca'&gt;ПРОБЛЕМА (ЭФФЕКТ)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;&lt;font style='font-size:15px;color:#ffffff'&gt;Снижение производительности,&lt;br&gt;сбои и потеря доступности&lt;br&gt;системы «Медикаменте»&lt;br&gt;при миграции и ×5 росте&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#991b1b;strokeColor=#ef4444;strokeWidth=3;fontColor=#ffffff;align=center;verticalAlign=middle;spacing=10;" parent="1" vertex="1">
+          <mxGeometry x="1750" y="490" width="405" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="i5" value="&lt;b&gt;&lt;font style='font-size:13px;color:#ffffff'&gt;1. ИНФРАСТРУКТУРА&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#2563eb;strokeColor=#2563eb;strokeWidth=2;fontColor=#ffffff;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="250" y="105" width="270" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="i6" value="" style="endSize=10;html=1;rounded=0;strokeColor=#2563eb;strokeWidth=3.2;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="385" y="157" as="sourcePoint"/>
+            <mxPoint x="545" y="585" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i7" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Единый сервер (SPOF)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Windows Server 2022 в офисе — нет резервирования и отказоустойчивости&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="45" y="195" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i8" value="" style="endSize=10;html=1;rounded=0;strokeColor=#2563eb;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="229" as="sourcePoint"/>
+            <mxPoint x="412" y="229" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i9" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Каналы связи филиалов&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Задержки и узкая полоса ГОСТ VPN между новыми филиалами и ЦОД&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="79" y="285" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i10" value="" style="endSize=10;html=1;rounded=0;strokeColor=#2563eb;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="319" as="sourcePoint"/>
+            <mxPoint x="446" y="319" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i11" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Оверхед кластера K8s&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Потребление CPU/RAM на mTLS, Vault, Elastic SIEM и OpenMetadata&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="112" y="375" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i12" value="" style="endSize=10;html=1;rounded=0;strokeColor=#2563eb;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="447" y="409" as="sourcePoint"/>
+            <mxPoint x="479" y="409" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i13" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Узкое место СХД / IOPS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Массовый перенос сканов JPG/PDF и шифрованные бэкапы при ×5 росте&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="146" y="465" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i14" value="" style="endSize=10;html=1;rounded=0;strokeColor=#2563eb;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="481" y="499" as="sourcePoint"/>
+            <mxPoint x="513" y="499" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i15" value="&lt;b&gt;&lt;font style='font-size:13px;color:#ffffff'&gt;2. ПО И БАЗЫ ДАННЫХ&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#7c3aed;strokeColor=#7c3aed;strokeWidth=2;fontColor=#ffffff;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="810" y="105" width="270" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="i16" value="" style="endSize=10;html=1;rounded=0;strokeColor=#7c3aed;strokeWidth=3.2;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="945" y="157" as="sourcePoint"/>
+            <mxPoint x="1105" y="585" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i17" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Файловый режим 1С (.1CD)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Жёсткие блокировки таблиц при одновременной работе филиалов&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="605" y="195" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i18" value="" style="endSize=10;html=1;rounded=0;strokeColor=#7c3aed;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="229" as="sourcePoint"/>
+            <mxPoint x="972" y="229" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i19" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Распределённые домены&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;N+1 сетевые вызовы и согласованность между PII, EHR и Schedule DB&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="639" y="285" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i20" value="" style="endSize=10;html=1;rounded=0;strokeColor=#7c3aed;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="974" y="319" as="sourcePoint"/>
+            <mxPoint x="1006" y="319" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i21" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Нагрузка криптографии и ABAC&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Задержки на Envelope Encryption (Vault) и проверки OPA на каждый запрос&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="672" y="375" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i22" value="" style="endSize=10;html=1;rounded=0;strokeColor=#7c3aed;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1007" y="409" as="sourcePoint"/>
+            <mxPoint x="1039" y="409" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i23" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Индексы и схемы БД&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Падение скорости запросов после заливки неструктурированных Excel&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="706" y="465" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i24" value="" style="endSize=10;html=1;rounded=0;strokeColor=#7c3aed;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1041" y="499" as="sourcePoint"/>
+            <mxPoint x="1073" y="499" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i25" value="&lt;b&gt;&lt;font style='font-size:13px;color:#ffffff'&gt;3. ИНТЕГРАЦИИ&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#0f766e;strokeColor=#0f766e;strokeWidth=2;fontColor=#ffffff;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1370" y="105" width="270" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="i26" value="" style="endSize=10;html=1;rounded=0;strokeColor=#0f766e;strokeWidth=3.2;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1505" y="157" as="sourcePoint"/>
+            <mxPoint x="1665" y="585" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i27" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Устаревший TCP/IP-OLE&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Хрупкий синхронный обмен ККМ ↔ 1С и 1С ↔ 1С не масштабируется&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ccfbf1;strokeColor=#0f766e;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="1165" y="195" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i28" value="" style="endSize=10;html=1;rounded=0;strokeColor=#0f766e;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1500" y="229" as="sourcePoint"/>
+            <mxPoint x="1532" y="229" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i29" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Внешние API-зависимости&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Таймауты и лимиты API лаборатории, эквайера и голосового робота&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ccfbf1;strokeColor=#0f766e;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="1199" y="285" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i30" value="" style="endSize=10;html=1;rounded=0;strokeColor=#0f766e;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1534" y="319" as="sourcePoint"/>
+            <mxPoint x="1566" y="319" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i31" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Несовместимость форматов&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Разрозненные Excel/PDF/JPG против строгих контрактов OpenAPI&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ccfbf1;strokeColor=#0f766e;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="1232" y="375" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i32" value="" style="endSize=10;html=1;rounded=0;strokeColor=#0f766e;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1567" y="409" as="sourcePoint"/>
+            <mxPoint x="1599" y="409" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i33" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Период Dual-Write&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Рассинхронизация данных при параллельной работе Excel/1С и новых сервисов&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ccfbf1;strokeColor=#0f766e;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="1266" y="465" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i34" value="" style="endSize=10;html=1;rounded=0;strokeColor=#0f766e;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1601" y="499" as="sourcePoint"/>
+            <mxPoint x="1633" y="499" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i35" value="&lt;b&gt;&lt;font style='font-size:13px;color:#ffffff'&gt;4. ДАННЫЕ И БЕЗОПАСНОСТЬ&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#dc2626;strokeColor=#dc2626;strokeWidth=2;fontColor=#ffffff;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="250" y="1020" width="270" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="i36" value="" style="endSize=10;html=1;rounded=0;strokeColor=#dc2626;strokeWidth=3.2;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="385" y="1020" as="sourcePoint"/>
+            <mxPoint x="545" y="585" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i37" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Грязные данные в Excel&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Дубли пациентов, ошибки ФИО/ДР, расхождения двойного учёта кассиров&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="147" y="635" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i38" value="" style="endSize=10;html=1;rounded=0;strokeColor=#dc2626;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="482" y="669" as="sourcePoint"/>
+            <mxPoint x="514" y="669" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i39" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Тяжёлые проверки на горячем пути&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Задержки из-за синхронного Presidio NER, DLP и тегирования&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="114" y="725" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i40" value="" style="endSize=10;html=1;rounded=0;strokeColor=#dc2626;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="449" y="759" as="sourcePoint"/>
+            <mxPoint x="481" y="759" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i41" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Отказ сервисов ИБ (SPOF)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Недоступность Vault, Keycloak или OPA останавливает работу клиники&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="81" y="815" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i42" value="" style="endSize=10;html=1;rounded=0;strokeColor=#dc2626;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="416" y="849" as="sourcePoint"/>
+            <mxPoint x="448" y="849" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i43" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Риски миграции ПДн/PHI&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Потеря целостности или утечка врачебной тайны при переносе&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="48" y="905" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i44" value="" style="endSize=10;html=1;rounded=0;strokeColor=#dc2626;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="383" y="939" as="sourcePoint"/>
+            <mxPoint x="415" y="939" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i45" value="&lt;b&gt;&lt;font style='font-size:13px;color:#ffffff'&gt;5. ПЕРСОНАЛ И КОМПЕТЕНЦИИ&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#d97706;strokeColor=#d97706;strokeWidth=2;fontColor=#ffffff;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="810" y="1020" width="270" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="i46" value="" style="endSize=10;html=1;rounded=0;strokeColor=#d97706;strokeWidth=3.2;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="945" y="1020" as="sourcePoint"/>
+            <mxPoint x="1105" y="585" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i47" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Малый IT-отдел (Bus Factor = 1)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Всего 3 чел.: перегрузка CTO и сисадмина при запуске K8s и ИБ&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="707" y="635" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i48" value="" style="endSize=10;html=1;rounded=0;strokeColor=#d97706;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1042" y="669" as="sourcePoint"/>
+            <mxPoint x="1074" y="669" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i49" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Дефицит экспертизы стека&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Нехватка опыта в микросервисах, DevSecOps, Vault, OPA и Data Lake&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="674" y="725" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i50" value="" style="endSize=10;html=1;rounded=0;strokeColor=#d97706;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1009" y="759" as="sourcePoint"/>
+            <mxPoint x="1041" y="759" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i51" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Сопротивление персонала&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Ошибки и саботаж врачей/ресепшена при уходе от Excel и Outlook&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="641" y="815" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i52" value="" style="endSize=10;html=1;rounded=0;strokeColor=#d97706;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="976" y="849" as="sourcePoint"/>
+            <mxPoint x="1008" y="849" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i53" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Быстрый найм и онбординг&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Одновременное обучение десятков новых сотрудников в филиалах&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="608" y="905" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i54" value="" style="endSize=10;html=1;rounded=0;strokeColor=#d97706;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="943" y="939" as="sourcePoint"/>
+            <mxPoint x="975" y="939" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i55" value="&lt;b&gt;&lt;font style='font-size:13px;color:#ffffff'&gt;6. ПРОЦЕССЫ И УПРАВЛЕНИЕ&lt;/font&gt;&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#16a34a;strokeColor=#16a34a;strokeWidth=2;fontColor=#ffffff;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1370" y="1020" width="270" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="i56" value="" style="endSize=10;html=1;rounded=0;strokeColor=#16a34a;strokeWidth=3.2;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1505" y="1020" as="sourcePoint"/>
+            <mxPoint x="1665" y="585" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i57" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Риск «Большого взрыва»&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Одновременное переключение всех отделов вместо Strangler Fig&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="1267" y="635" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i58" value="" style="endSize=10;html=1;rounded=0;strokeColor=#16a34a;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1602" y="669" as="sourcePoint"/>
+            <mxPoint x="1634" y="669" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i59" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Нет нагрузочных тестов и DRP&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Отсутствие тестов на ×5 нагрузку и проверенного плана отката&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="1234" y="725" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i60" value="" style="endSize=10;html=1;rounded=0;strokeColor=#16a34a;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1569" y="759" as="sourcePoint"/>
+            <mxPoint x="1601" y="759" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i61" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Ручные узкие процессы&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Двойной учёт в кассе и ручные обзвоны ресепшена тормозят MVP&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="1201" y="815" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i62" value="" style="endSize=10;html=1;rounded=0;strokeColor=#16a34a;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1536" y="849" as="sourcePoint"/>
+            <mxPoint x="1568" y="849" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i63" value="&lt;b&gt;&lt;font style='font-size:11px;color:#0f172a'&gt;Узкие CI/CD и комплаенс-гейты&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px;color:#334155'&gt;Задержки релизов из-за неотлаженных автопроверок тегов и 152-ФЗ&lt;/font&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=1.8;fontColor=#0f172a;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" parent="1" vertex="1">
+          <mxGeometry x="1168" y="905" width="335" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="i64" value="" style="endSize=10;html=1;rounded=0;strokeColor=#16a34a;strokeWidth=1.8;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1503" y="939" as="sourcePoint"/>
+            <mxPoint x="1535" y="939" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i65" value="&lt;b&gt;&lt;font style='color:#0f172a'&gt;Методика:&lt;/font&gt;&lt;/b&gt; &lt;font style='color:#334155'&gt;Диаграмма Исикавы (6M для IT-миграции) охватывает 6 категорий и 24 корневые причины узких мест. Меры устранения и их приоритизация (P0 / P1 / P2) приведены в отчёте Task4/README.md.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;align=left;verticalAlign=middle;spacingLeft=14;" parent="1" vertex="1">
+          <mxGeometry x="40" y="1098" width="2120" height="40" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
